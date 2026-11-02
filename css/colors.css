@@ -1,3 +1,4 @@
+#horari
 .ASO{
     background-color: aqua;
 }
@@ -21,4 +22,18 @@
 }
 .SX{
     background-color: chocolate;
+}
+
+#grid
+.one {
+    background-color: rgb(255, 238, 0);
+}
+.two {
+    background-color: red;
+}
+.three {
+    background-color: green;
+}
+.four {
+    background-color: grey;
 }
