@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validant sense JS</title>
+</head>
+<body>
+  <h1>Formulari amb validació nativa</h1>
+
+  <form action="#" method="post">
+    <p>
+      <label for="nom">Nom:</label>
+      <input type="text" id="nom" name="nom" maxlength="50" required>
+    </p>
+
+    <p>
+      <label for="correu">Correu electrònic:</label>
+      <input type="email" id="correu" name="correu" required>
+    </p>
+
+    <p>
+      <label for="contrasenya">Contrasenya (mínim 8 caràcters):</label>
+      <input type="password" id="contrasenya" name="contrasenya" minlength="8" required>
+    </p>
+
+    <p>
+      <label for="telefon">Telèfon (9 dígits):</label>
+      <input type="tel" id="telefon" name="telefon"
+             pattern="[0-9]{9}" maxlength="9"
+             title="Introdueix exactament 9 dígits numèrics" required>
+    </p>
+
+    <p>
+      <label for="edat">Edat (opcional, entre 16 i 99):</label>
+      <input type="number" id="edat" name="edat" min="16" max="99" step="1">
+    </p>
+
+    <p>
+      <button type="submit">Envia</button>
+    </p>
+  </form>
+</body>
+</html>

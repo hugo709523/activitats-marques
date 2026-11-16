@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La meva pàgina personal</title>
+</head>
+<body>
+  <header>
+    <h1>La meva pàgina personal</h1>
+    <p>Un racó d'Internet on explico qui sóc, què m'agrada i com contactar amb mi.</p>
+    <nav>
+      <a href="#horari">Horari</a> |
+      <a href="#video">Vídeo</a> |
+      <a href="#preferencies">Preferències</a> |
+      <a href="#contacte">Contacte</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="horari">
+      <h2>El meu horari setmanal</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Dia</th>
+            <th>Matí</th>
+            <th>Tarda</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dilluns</td>
+            <td>Classe</td>
+            <td>Pràctiques</td>
+          </tr>
+          <tr>
+            <td>Dimarts</td>
+            <td>Classe</td>
+            <td>Estudi</td>
+          </tr>
+          <tr>
+            <td>Dimecres</td>
+            <td>Classe</td>
+            <td>Esport</td>
+          </tr>
+          <tr>
+            <td>Dijous</td>
+            <td>Classe</td>
+            <td>Projectes</td>
+          </tr>
+          <tr>
+            <td>Divendres</td>
+            <td>Classe</td>
+            <td>Descans</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="video">
+      <h2>El meu vídeo preferit</h2>
+      <p>Aquest és un vídeo que m'agrada molt:
+        <a href="https://www.youtube.com/watch?v=ID_DEL_VIDEO" target="_blank">mira'l a YouTube</a>
+      </p>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/ID_DEL_VIDEO"
+        title="El meu vídeo preferit"
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <section id="preferencies">
+      <h2>Les meves preferències</h2>
+      <ul>
+        <li>Música: pop i rock</li>
+        <li>Pel·lícules: ciència-ficció</li>
+        <li>Menjar: pizza i paella</li>
+      </ul>
+
+      <h3>Objectius d'aquest any</h3>
+      <ol>
+        <li>Aprovar tots els mòduls</li>
+        <li>Millorar amb Python</li>
+        <li>Fer més esport</li>
+      </ol>
+    </section>
+
+    <section id="contacte">
+      <h2>Contacte</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="nom">Nom:</label>
+          <input type="text" id="nom" name="nom" required>
+        </p>
+        <p>
+          <label for="correu">Correu electrònic:</label>
+          <input type="email" id="correu" name="correu" required>
+        </p>
+        <p>
+          <label for="missatge">Missatge:</label><br>
+          <textarea id="missatge" name="missatge" rows="5" cols="40" required></textarea>
+        </p>
+        <p>
+          <button type="submit">Envia</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 La meva pàgina personal. <a href="#">Torna a dalt</a></p>
+  </footer>
+</body>
+</html>
