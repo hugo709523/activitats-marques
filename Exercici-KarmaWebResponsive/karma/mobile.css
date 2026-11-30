@@ -1,0 +1,95 @@
+:root{
+    --primaryColor: #E0623A;
+    --secondaryColor: gray;
+    --textColor: white;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    #main-logo{width: 24px;}
+    #desktop-nav{display: none;}
+}
+
+main{
+    #banner{
+        padding: 5em;
+        min-height: 75vh;
+        background-image: url('../img/first-background.jpg');
+        background-size: cover;
+        background-position-x: 100vw;
+        color: var(--textColor);
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2em;
+
+        h3{font-weight: normal;}
+        button{
+            padding:0.75em; 
+            border: none;
+            border-radius: 4px;
+            background-color: var(--primaryColor);
+            color: var(--textColor);
+            cursor: pointer;
+        }
+    }
+
+    #features{
+        padding: 4em;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 2em;
+
+        #box-content{
+            display: flex;
+            gap: 2em;
+            flex-direction: column;
+        }
+        div.box img{width:40%;}
+        div.box h3{font-weight: normal;}
+    }
+}
+
+footer{
+    border-top: 2px solid var(--secondaryColor);
+    padding-top: 2em;
+    margin: 2em;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+
+    #social-links{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 1em;
+        a{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--secondaryColor);
+            border-radius: 100%;
+        }
+        img{width: 70%;}
+    }
+    p{color: var(--secondaryColor);}
+}
